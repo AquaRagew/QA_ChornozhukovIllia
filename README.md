@@ -1,1 +1,1 @@
-# QA_ChornozhukovIllia
+# QA-ChornozhukovIllia
